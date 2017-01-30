@@ -11,6 +11,18 @@ Usage for data analysis.<br>
 
 ##prototype GeneriqueSDK()
 
+###public void init(_string_ apikey)
+
+initialise the connection with the API, optionnal method.<br>
+
+###public bool disconnect(_object_ disconnectParam)
+
+If the API use connection, call this method to disconnect.<br>
+
+###public void get(_object_ params, _function_ callback(_object_ response))
+
+Send a JSONP request to the api and get the full response in the callback function.<br>
+
 ###public void setApiKey(_string_ apikey, _string_ apikeyPar = "apikey")
 
 Set the key of the api you are using.<br>
@@ -22,10 +34,6 @@ Set the timeout of the query.<br>
 ###public void setUrl(_string_ url)
 
 Set the full url (including REST prefix to the SDK).<br>
-
-###public void get(_object_ params, _function_ callback(_object_ response))
-
-Send a JSONP request to the api and get the full response in the callback function.<br>
 
 ##Example of use
 
