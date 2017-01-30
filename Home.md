@@ -15,6 +15,10 @@ Usage for data analysis.<br>
 
 Set the key of the api you are using.<br>
 
+###public void setTimeOut(_int_ timeout)
+
+Set the timeout of the query.<br>
+
 ###public void setUrl(_string_ url)
 
 Set the full url (including REST prefix to the SDK).<br>
